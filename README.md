@@ -70,19 +70,6 @@ NULL;
 ### expiry_alerts  
 - alert_id, product_id, alert_type (WARNING/URGENT/EXPIRED), days_remaining, acknowledged
 
-## Quick Start
-
-Run all at once:
-```sql
-@run_all.sql
-```
-
-Or step-by-step:
-```sql
-@setup.sql      -- Creates tables and sample data
-@solution.sql   -- Creates PL/SQL package with demo procedures
-@tests.sql      -- Runs tests and Collections/Records/GOTO demo
-```
 
 ## Procedure to See the Demo
 
