@@ -13,7 +13,7 @@ END;
 /
 
 
--- Products table with expiry date
+-- Products table with expiry date and discount calculation
 CREATE TABLE products (
     product_id    NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     product_name  VARCHAR2(100) NOT NULL,
@@ -21,6 +21,7 @@ CREATE TABLE products (
     expiry_date   DATE NOT NULL,
     quantity      NUMBER(10,2) DEFAULT 1,
     price         NUMBER(10,2),
+    discounted_price NUMBER(10,2),
     created_at    TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at    TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );

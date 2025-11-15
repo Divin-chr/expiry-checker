@@ -3,16 +3,24 @@ SET SERVEROUTPUT ON SIZE 1000000;
 SET LINESIZE 120;
 SET PAGESIZE 50;
 
-PROMPT Installing Product Expiration Tracking System...
-PROMPT ============================================
+PROMPT ========================================
+PROMPT PRODUCT EXPIRATION TRACKER SYSTEM
+PROMPT With 2% Daily Discount Calculator
+PROMPT ========================================
+PROMPT
 
-PROMPT Step 1: Creating schema objects and sample data...
+PROMPT Step 1: Setting up database schema...
 @setup.sql
 
-PROMPT Step 2: Installing PL/SQL package and scheduler job...
+PROMPT
+PROMPT Step 2: Running Collections/Records/GOTO demo...
 @solution.sql
 
-PROMPT Step 3: Running test suite...
-@tests.sql
+PROMPT
+PROMPT Step 3: Calculating and applying discounts...
+@discount_calculator.sql
 
-PROMPT Installation and testing complete.
+PROMPT
+PROMPT ========================================
+PROMPT SYSTEM COMPLETE
+PROMPT ========================================
